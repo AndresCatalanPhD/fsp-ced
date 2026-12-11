@@ -1,4 +1,4 @@
-"""Quick end-to-end test of every runner before the real campaign (about 15 minutes on Colab).
+"""Quick end-to-end test of every runner before a full campaign (about 15 minutes on Colab).
 
 Runs each experiment script on a few small instances (and on the smallest large instance) with short time limits, writing
 to a scratch folder that is NOT the results folder, then runs the analysis on those records and checks that
@@ -110,7 +110,7 @@ if __name__ == "__main__":
                                                      "--limit", 1], log, fails)
     run("dispersed: root bounds", ["root_bounds.py", "--inst", "instances_dispersed", "--out",
                                    f"{out}/disp_root.jsonl", "--tl", 10, "--limit", 1], log, fails)
-    # revision experiments: strength of the master problem and sensitivity of the gain
+    # further experiments: strength of the master problem and sensitivity of the gain
     run("root bounds of the master problem", ["root_bounds.py", "--inst", "instances", "--out", f"{out}/root.jsonl",
                                               "--tl", 10, "--limit", 2], log, fails)
     run("short-window: root bounds", ["root_bounds.py", "--inst", "instances_short", "--out",

@@ -2,7 +2,7 @@
 
 Code, instances and experiment scripts for the paper *"Fire scheduling with common and expandable deadlines: a flow shop
 characterization, valid inequalities, and a logic-based Benders decomposition"*
-(Canut-de-Bon, Catalán and Yuraszeck). Code version 3, revision 1.
+(Canut-de-Bon, Catalán and Yuraszeck). Code version 3.
 
 ## Layout
 ```
